@@ -1,0 +1,405 @@
+$bgcolor : #f5f7fa;
+$color:#4cafaf;
+$primary: #4caf4f;
+$dark-bg: #0f172a;
+$dark-text: #e5e7eb;
+$light-bg: #ffffff;
+$text-color: #111827;
+$font-main: 'Inter', sans-serif;
+
+.nexcent-navbar {
+  font-family: $font-main;
+  background-color: $bgcolor;
+  padding: 18px 0;
+  .navbar-brand {
+    font-size: 22px;
+    font-weight: 700;
+    .brand-text {
+      color: $text-color;
+    }
+  }
+  .nav-link {
+    color: $text-color;
+    font-weight: 500;
+    margin: 0 12px;
+    &:hover,
+    &.active {
+      color: $primary;
+    }
+  }
+  .login-link {
+    font-weight: 500;
+    color: $text-color;
+    text-decoration: none;
+    &:hover {
+      color: $primary;
+    }
+  }
+  .btn-signup {
+    background-color: $primary;
+    color: #fff;
+    padding: 8px 20px;
+    font-weight: 600;
+    border-radius: 6px;
+    &:hover {
+      background-color: darken($primary, 6%);
+      color: #fff;
+    }
+  }
+}
+.dark-mode {
+  background-color: $dark-bg;
+  .nexcent-navbar {
+    background-color: $dark-bg;
+    .brand-text,
+    .nav-link,
+    .login-link {
+      color: $dark-text;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: $primary;
+    }
+    .navbar-toggler {
+      border-color: rgba(255,255,255,.2);
+    }
+  }
+  .client{
+    color:$dark-text;
+    p{
+        color:$dark-text;
+    }
+    i{
+        color:$dark-text ;
+    }
+  }
+  .content-heading{
+    color: $dark-text;
+  }
+  .login-heading{
+    color: $dark-text;
+  }
+  .customers{
+    color: $dark-text;
+  }
+  .update{
+    color: $dark-text;
+  }
+}
+
+
+button {
+    background-color:$color;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 30px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    &:hover {
+        background-color: darken($color, 10%);
+    }
+}
+
+.hero-section {
+    background-color: $bgcolor;
+    padding: 70px 0px;
+
+    .heading {
+        font-weight: 600;
+        font-size: 64px;
+        line-height: 76px;
+        margin-top: 30px;
+
+        span {
+            color:$color;
+        }
+    }
+
+    .text {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #666666;
+        margin-top: 16px;
+    }
+
+    lottie-player {
+        height:auto;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+.client {
+    padding: 20px 0px;
+    text-align: center;
+
+    h3 {
+        font-weight: 600;
+        padding-top: 20px;
+        font-size: 36px;
+        line-height: 44px;
+        text-align: center;
+        margin-bottom: 32px;
+    }
+
+    p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #666666;
+        margin-bottom: 40px;
+    }
+
+    i {
+        color: black;
+        height: 48px;
+        width: 48px;
+        font-size: x-large;
+    }
+}
+
+.community {
+    @extend .client;
+
+    h3 {
+        @extend h3;
+        padding: 10px 0px;
+        margin-bottom: 10px;
+
+        span {
+            display: block;
+            line-height: 60px
+        }
+    }
+
+    p {
+        @extend p;
+        margin-bottom: 10px;
+    }
+
+    i {
+        color: black;
+        height: 48px;
+        width: 48px;
+        font-size: x-large;
+    }
+}
+
+.member {
+    padding: 30px 50px;
+    margin: 5px;
+    box-shadow: 0px 1px 3px #abbed1;
+
+    i {
+        width: 65px;
+        height: 56px;
+        color: green;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .member {
+        padding: 10px 20px;
+    }
+}
+.lock {
+   padding: 20px 0px;
+}
+
+.lock-content {    
+    display: flex;
+    align-items: center;
+    padding: 15% 0%;
+    .content-heading {
+        h3 {
+            @extend h3;
+            font-size:40px;
+        }
+
+        p {
+            @extend p;
+        }
+    }
+}
+
+.achievement {
+ background-image: 
+  linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+  url("../img/img15.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  min-height: 20vh;
+  position: relative;
+  color:  white;
+  .heading {
+  font-weight: 600;
+  font-size: 51px;
+  line-height: 60px;
+  margin-top: 30px;
+  span {
+    color: $color;
+  }
+}
+.achieve-icon {
+  lottie-player {
+    height: 100px;
+    width: 100%;
+  }
+}
+
+}
+.customers{
+    img{
+        border-radius: 8px;
+        width: 100%;
+        height:100%;
+    }
+.customer-content{
+    .customer-name{
+        h3{
+            @extend h3;
+            font-size:30px;
+            color: $color;
+        }
+    }
+}
+@media (min-width:992px) {
+    .img{
+        height: 350px;
+        overflow: hidden;
+    }
+}
+@media (max-width:768px) {
+    .img{
+        height: 350px;
+        overflow: hidden;
+    }
+}
+.frame{
+    i{
+        display: flex;
+        align-items: center
+    }
+    .button{
+        color: $color;
+        background-color: transparent;
+    }
+}
+}
+
+
+.update{
+    p{
+        padding:1% 20%;
+    }
+    .update-card{
+        position: relative;
+        img{
+            width: 100%;
+            border-radius: 8px;
+        }
+        .card{
+            margin: 0% 5%;
+            padding: 2% 7%;
+            position: relative;
+            bottom: 2rem;
+            h3{
+                @extend h3;
+                font-size: 28px;
+                margin-top: 15px;
+            }
+            .button{
+                color: $color;
+                margin: 1% 0%;
+            }
+        }
+    }
+}
+
+@media (max-width: 992px) {
+  .update-card {
+    .card {
+      margin: 0 3%;
+      top: 50%;
+
+      h3 {
+        font-size: 14px;
+        margin-top: 5px;
+      }
+
+      .button {
+        color: $color;
+      }
+    }
+  }
+}
+@media (max-width:768px) {
+    .update{ 
+        margin-top: 2%;
+        p{
+        padding:1%;
+        }
+    }
+}
+
+
+.footer-head{
+    padding: 32px 16px;
+    background-color: $bgcolor;
+    border-radius:40px 40px 0px 0px ;
+    text-align: center;
+    h1{
+        font-size: 64px;
+        line-height: 76px;
+        font-weight: 600;
+        text-align: center;
+        padding:0% 20%;
+        margin-bottom: 20px;
+    }
+}
+
+.footer-body{
+    background-color: #263238;
+    color: white;
+    .footer-name{
+        .copyright{
+            font-size: 14px;
+            color: #666666;
+            line-height: 0.5;
+        }
+        .footer-icon{
+            display: flex;
+            margin-top:13%;
+            .icon{
+                border-radius: 50%;
+                width:40px;
+                height:40px;
+                margin:0px 5px;
+                background-color: #3c464c;
+                text-align: center;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    }
+    p{
+        font-weight: 400;
+        font-size:normal;
+    }
+    input{
+        padding: 5px 10px;
+        background-color: #3c464c;
+        border: none;
+        outline: none;
+        border-radius: 8px;
+        color: #ffffff;
+    }
+}
